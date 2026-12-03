@@ -1,0 +1,92 @@
+{
+ "title": "Venture Archives",
+ "subtitle": "Finished videos",
+ "ratio": "0.5625",
+ "groups": {
+  "chalet": "Chalet",
+  "mountains": "Mountains"
+ },
+ "order": [
+  "chalet",
+  "mountains"
+ ],
+ "items": [
+  {
+   "title": "Chalet 01",
+   "short": "01",
+   "id": "chalet-01",
+   "group": "chalet",
+   "kind": "video",
+   "dur": 3.75,
+   "audio": false,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Chalet 02",
+   "short": "02",
+   "id": "chalet-02",
+   "group": "chalet",
+   "kind": "video",
+   "dur": 6.75,
+   "audio": false,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Chalet 04",
+   "short": "04",
+   "id": "chalet-04",
+   "group": "chalet",
+   "kind": "video",
+   "dur": 6.46,
+   "audio": false,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Chalet 05",
+   "short": "05",
+   "id": "chalet-05",
+   "group": "chalet",
+   "kind": "video",
+   "dur": 2.58,
+   "audio": false,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Mountains 01",
+   "short": "01",
+   "id": "mountains-01",
+   "group": "mountains",
+   "kind": "video",
+   "dur": 2.33,
+   "audio": false,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Mountains 02",
+   "short": "02",
+   "id": "mountains-02",
+   "group": "mountains",
+   "kind": "video",
+   "dur": 6.74,
+   "audio": false,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Mountains 04",
+   "short": "04",
+   "id": "mountains-04",
+   "group": "mountains",
+   "kind": "video",
+   "dur": 4.58,
+   "audio": false,
+   "w": 1080,
+   "h": 1920
+  }
+ ]
+}
