@@ -1,54 +1,84 @@
 {
  "title": "Venture Archives",
- "subtitle": "Finished videos",
+ "subtitle": "Finished shots",
  "ratio": "0.5625",
  "groups": {
-  "chalet": "Chalet",
-  "mountains": "Mountains"
+  "A": "Couple at the car",
+  "B": "Couple with flowers and bag",
+  "C": "Him wide at the car",
+  "D": "Him medium at the car",
+  "E": "Newspaper",
+  "H": "Earphones close up",
+  "I": "Her solo"
  },
  "order": [
-  "chalet",
-  "mountains"
+  "A",
+  "B",
+  "C",
+  "D",
+  "E",
+  "H",
+  "I"
  ],
  "items": [
   {
-   "title": "Chalet 01",
-   "short": "01",
-   "id": "chalet-01",
-   "group": "chalet",
+   "title": "Couple at the car",
+   "tag": "Chalet",
+   "tagAlt": false,
+   "meta": [
+    "Video 01 \u00b7 Shot 1/5"
+   ],
+   "short": "C",
+   "id": "finished_A_vsarahmaria_s1_chalet",
+   "group": "A",
    "kind": "video",
-   "dur": 3.75,
+   "dur": 0.87,
    "audio": false,
    "w": 1080,
    "h": 1920
   },
   {
-   "title": "Chalet 02",
-   "short": "02",
-   "id": "chalet-02",
-   "group": "chalet",
+   "title": "Couple at the car",
+   "tag": "Mountains",
+   "tagAlt": true,
+   "meta": [
+    "Video 01 \u00b7 Shot 1/5"
+   ],
+   "short": "M",
+   "id": "finished_A_vsarahmaria_s1_mountains",
+   "group": "A",
    "kind": "video",
-   "dur": 6.75,
+   "dur": 0.87,
    "audio": false,
    "w": 1080,
    "h": 1920
   },
   {
-   "title": "Chalet 04",
-   "short": "04",
-   "id": "chalet-04",
-   "group": "chalet",
+   "title": "Couple at the car",
+   "tag": "Mountains",
+   "tagAlt": true,
+   "meta": [
+    "Video 04 \u00b7 Shot 7/7"
+   ],
+   "short": "M",
+   "id": "finished_A_bbl-drakexxx7_s7_mountains",
+   "group": "A",
    "kind": "video",
-   "dur": 6.46,
+   "dur": 1.75,
    "audio": false,
    "w": 1080,
    "h": 1920
   },
   {
-   "title": "Chalet 05",
-   "short": "05",
-   "id": "chalet-05",
-   "group": "chalet",
+   "title": "Couple with flowers and bag",
+   "tag": "Chalet",
+   "tagAlt": false,
+   "meta": [
+    "Video 05 \u00b7 Shot 2/6"
+   ],
+   "short": "C",
+   "id": "finished_B_mickjaggedd_s2_chalet",
+   "group": "B",
    "kind": "video",
    "dur": 2.58,
    "audio": false,
@@ -56,10 +86,175 @@
    "h": 1920
   },
   {
-   "title": "Mountains 01",
-   "short": "01",
-   "id": "mountains-01",
-   "group": "mountains",
+   "title": "Him wide at the car",
+   "tag": "Chalet",
+   "tagAlt": false,
+   "meta": [
+    "Video 02 \u00b7 Shot 1/5"
+   ],
+   "short": "C",
+   "id": "finished_C_brendaidb_s1_chalet",
+   "group": "C",
+   "kind": "video",
+   "dur": 2.92,
+   "audio": false,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Him wide at the car",
+   "tag": "Mountains",
+   "tagAlt": true,
+   "meta": [
+    "Video 02 \u00b7 Shot 1/5"
+   ],
+   "short": "M",
+   "id": "finished_C_brendaidb_s1_mountains",
+   "group": "C",
+   "kind": "video",
+   "dur": 2.88,
+   "audio": false,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Him medium at the car",
+   "tag": "Chalet",
+   "tagAlt": false,
+   "meta": [
+    "Video 01 \u00b7 Shot 4/5"
+   ],
+   "short": "C",
+   "id": "finished_D_vsarahmaria_s4_chalet",
+   "group": "D",
+   "kind": "video",
+   "dur": 1.46,
+   "audio": false,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Him medium at the car",
+   "tag": "Mountains",
+   "tagAlt": true,
+   "meta": [
+    "Video 01 \u00b7 Shot 4/5"
+   ],
+   "short": "M",
+   "id": "finished_D_vsarahmaria_s4_mountains",
+   "group": "D",
+   "kind": "video",
+   "dur": 1.45,
+   "audio": false,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Him medium at the car",
+   "tag": "Chalet",
+   "tagAlt": false,
+   "meta": [
+    "Video 02 \u00b7 Shot 5/5"
+   ],
+   "short": "C",
+   "id": "finished_D_brendaidb_s5_chalet",
+   "group": "D",
+   "kind": "video",
+   "dur": 1.54,
+   "audio": false,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Him medium at the car",
+   "tag": "Mountains",
+   "tagAlt": true,
+   "meta": [
+    "Video 02 \u00b7 Shot 5/5"
+   ],
+   "short": "M",
+   "id": "finished_D_brendaidb_s5_mountains",
+   "group": "D",
+   "kind": "video",
+   "dur": 1.53,
+   "audio": false,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Him medium at the car",
+   "tag": "Chalet",
+   "tagAlt": false,
+   "meta": [
+    "Video 04 \u00b7 Shot 1/7"
+   ],
+   "short": "C",
+   "id": "finished_D_bbl-drakexxx7_s1_chalet",
+   "group": "D",
+   "kind": "video",
+   "dur": 1.0,
+   "audio": false,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Him medium at the car",
+   "tag": "Mountains",
+   "tagAlt": true,
+   "meta": [
+    "Video 04 \u00b7 Shot 1/7"
+   ],
+   "short": "M",
+   "id": "finished_D_bbl-drakexxx7_s1_mountains",
+   "group": "D",
+   "kind": "video",
+   "dur": 0.97,
+   "audio": false,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Him medium at the car",
+   "tag": "Chalet",
+   "tagAlt": false,
+   "meta": [
+    "Video 04 \u00b7 Shot 4/7"
+   ],
+   "short": "C",
+   "id": "finished_D_bbl-drakexxx7_s4_chalet",
+   "group": "D",
+   "kind": "video",
+   "dur": 1.83,
+   "audio": false,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Newspaper",
+   "tag": "Chalet",
+   "tagAlt": false,
+   "meta": [
+    "Video 02 \u00b7 Shot 2/5"
+   ],
+   "short": "C",
+   "id": "finished_E_brendaidb_s2_chalet",
+   "group": "E",
+   "kind": "video",
+   "dur": 2.29,
+   "audio": false,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Newspaper",
+   "tag": "Mountains",
+   "tagAlt": true,
+   "meta": [
+    "Video 02 \u00b7 Shot 2/5"
+   ],
+   "short": "M",
+   "id": "finished_E_brendaidb_s2_mountains",
+   "group": "E",
    "kind": "video",
    "dur": 2.33,
    "audio": false,
@@ -67,23 +262,65 @@
    "h": 1920
   },
   {
-   "title": "Mountains 02",
-   "short": "02",
-   "id": "mountains-02",
-   "group": "mountains",
+   "title": "Newspaper",
+   "tag": "Chalet",
+   "tagAlt": false,
+   "meta": [
+    "Video 04 \u00b7 Shot 3/7"
+   ],
+   "short": "C",
+   "id": "finished_E_bbl-drakexxx7_s3_chalet",
+   "group": "E",
    "kind": "video",
-   "dur": 6.74,
+   "dur": 1.83,
    "audio": false,
    "w": 1080,
    "h": 1920
   },
   {
-   "title": "Mountains 04",
-   "short": "04",
-   "id": "mountains-04",
-   "group": "mountains",
+   "title": "Newspaper",
+   "tag": "Mountains",
+   "tagAlt": true,
+   "meta": [
+    "Video 04 \u00b7 Shot 3/7"
+   ],
+   "short": "M",
+   "id": "finished_E_bbl-drakexxx7_s3_mountains",
+   "group": "E",
    "kind": "video",
-   "dur": 4.58,
+   "dur": 1.87,
+   "audio": false,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Earphones close up",
+   "tag": "Chalet",
+   "tagAlt": false,
+   "meta": [
+    "Video 04 \u00b7 Shot 6/7"
+   ],
+   "short": "C",
+   "id": "finished_H_bbl-drakexxx7_s6_chalet",
+   "group": "H",
+   "kind": "video",
+   "dur": 1.79,
+   "audio": false,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Her solo",
+   "tag": "Chalet",
+   "tagAlt": false,
+   "meta": [
+    "Video 01 \u00b7 Shot 3/5"
+   ],
+   "short": "C",
+   "id": "finished_I_vsarahmaria_s3_chalet",
+   "group": "I",
+   "kind": "video",
+   "dur": 1.42,
    "audio": false,
    "w": 1080,
    "h": 1920
